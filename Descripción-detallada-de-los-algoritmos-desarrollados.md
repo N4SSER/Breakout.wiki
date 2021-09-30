@@ -6,3 +6,4 @@ Nosotros aplicamos un algoritmo de fuerza en el juego utilizando la sobreescritu
 
 Además, los varios métodos de nombre tick nos permitió poder resolver varios problemas sobre la detección de las colisiones del juego, estos algoritmos desarrollados por nosotros nos permitieron detectar y controlar las varias colisiones que sucedían en el juego. Este algoritmo se puede observar en la siguiente imagen:
 
+![](https://github.com/N4SSER/Breakout/blob/Game_mechanics_2/wiki_images/Tick.png)
